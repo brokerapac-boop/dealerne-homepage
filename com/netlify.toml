@@ -24,6 +24,13 @@
   to = "/academy"
   status = 301
 
+# 유튜브 채널 프로필에 거는 짧은 주소입니다. 프로필에서 들어온 방문을 따로 세기 위한 표식을 붙여 메인으로 보냅니다.
+[[redirects]]
+  from = "/yt"
+  to = "/?utm_source=youtube&utm_medium=channel&utm_campaign=profile"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

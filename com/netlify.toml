@@ -31,6 +31,13 @@
   status = 302
   force = true
 
+# 유튜브 영상 설명란에 거는 짧은 주소입니다. 설명란에서 들어온 방문을 프로필 유입과 구분해 셉니다.
+[[redirects]]
+  from = "/v"
+  to = "/?utm_source=youtube&utm_medium=description&utm_campaign=video"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

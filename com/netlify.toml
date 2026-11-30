@@ -38,6 +38,20 @@
   status = 302
   force = true
 
+# 유튜브에 거는 카카오톡 링크용 짧은 주소입니다. /kakao 경유 페이지에서 방문을 센 뒤 오픈채팅으로 넘깁니다.
+# /k 는 영상 설명란용, /kyt 는 채널 프로필용입니다.
+[[redirects]]
+  from = "/k"
+  to = "/kakao/?utm_source=youtube&utm_medium=description&utm_campaign=kakao"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/kyt"
+  to = "/kakao/?utm_source=youtube&utm_medium=channel&utm_campaign=kakao"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

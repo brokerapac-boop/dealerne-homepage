@@ -325,6 +325,7 @@
           if (msg) { msg.hidden = false; msg.innerHTML = '접수가 되지 않았습니다. 잠시 뒤 다시 시도하시거나 <a href="' + KAKAO + '" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">카카오톡 오픈채팅</a>으로 문의해 주세요.'; }
           return;
         }
+        try { if (window.gtag) window.gtag('event', 'generate_lead', { form_name: form.getAttribute('name') }); } catch (e) {}
         // 폼 내용을 완료 화면으로 바꿉니다 (폼 요소와 Netlify 속성은 그대로 둠)
         Array.prototype.forEach.call(form.children, function (el) { el.hidden = true; el.style.display = 'none'; });
         var box = document.createElement('div');

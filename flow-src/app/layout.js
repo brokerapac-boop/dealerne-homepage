@@ -23,6 +23,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="ko">
       <head>
+        {/* 방문 집계(구글 애널리틱스). 구글이 준 태그 그대로입니다. 이름·연락처 같은 입력 내용은 보내지 않습니다. */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WHZV3PJF" />
+        <script dangerouslySetInnerHTML={{ __html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());" }} />
         <link rel="icon" href="/favicon.ico" sizes="48x48" />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

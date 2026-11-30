@@ -128,7 +128,7 @@ function ApplyForm({ name, children, label, dark, onDone }) {
     setBusy(true); setFail(false);
     // 접수되면 같은 자리에서 완료 화면(카카오톡 오픈채팅 입장)으로 바뀜
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body })
-      .then((r) => { if (r.ok) onDone(); else setFail(true); })
+      .then((r) => { if (r.ok) { try { window.gtag && window.gtag('event', 'generate_lead', { form_name: name }); } catch (err) {} onDone(); } else setFail(true); })
       .catch(() => setFail(true))
       .finally(() => setBusy(false));
   };
